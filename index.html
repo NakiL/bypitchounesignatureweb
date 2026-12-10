@@ -661,9 +661,9 @@ const bottle=(T,liqC,capC)=>{const g=new T.Group();
 const hero3D=T=>{
   const cv=$('#gl'),hero=$('#hero'),r=mkRenderer(T,cv),sc=new T.Scene(),cam=new T.PerspectiveCamera(30,1,.1,100);cam.position.set(0,0,12);
   sc.environment=studio(T,r);
-  const bs=[[0x3d0410,0xc99a5b,-1],[0xd9a99a,0x8a5a36,1],[0x6b4520,0xd9ac6a,1]].map(([l,c,side],i)=>{const b=bottle(T,l,c);b.userData={side,s:i*2.1};sc.add(b);return b});
+  const bs=[[0x4a0204,0xc99a5b,-1],[0x7e0208,0x8a5a36,1],[0x6b4520,0xd9ac6a,1]].map(([l,c,side],i)=>{const b=bottle(T,l,c);b.userData={side,s:i*2.1};sc.add(b);return b});
   const nailG=new T.SphereGeometry(.5,32,24),floats=[];
-  [0xf2d0c0,0xc99a5b,0x7d1426,0xe8c8b8,0xc99a5b,0xf2d0c0].forEach((c,i)=>{const m=new T.Mesh(nailG,new T.MeshPhysicalMaterial({color:c,roughness:.15,clearcoat:1,metalness:c==0xc99a5b?.9:.05}));m.scale.set(.32,.56,.1);m.userData={s:i*1.7,rx:.004+i*.001};sc.add(m);floats.push(m)});
+  [0x8a030c,0xc99a5b,0x7d1426,0x6e0208,0xc99a5b,0x8a030c].forEach((c,i)=>{const m=new T.Mesh(nailG,new T.MeshPhysicalMaterial({color:c,roughness:.15,clearcoat:1,metalness:c==0xc99a5b?.9:.05}));m.scale.set(.32,.56,.1);m.userData={s:i*1.7,rx:.004+i*.001};sc.add(m);floats.push(m)});
   const D=240,pos=new Float32Array(D*3);for(let i=0;i<D;i++){pos[i*3]=(Math.random()-.5)*16;pos[i*3+1]=(Math.random()-.5)*10;pos[i*3+2]=(Math.random()-.5)*6-1}
   const pg=new T.BufferGeometry();pg.setAttribute('position',new T.BufferAttribute(pos,3));
   const dust=new T.Points(pg,new T.PointsMaterial({color:0xf0cf98,size:.045,transparent:true,opacity:.8,depthWrite:false,blending:T.AdditiveBlending}));sc.add(dust);
