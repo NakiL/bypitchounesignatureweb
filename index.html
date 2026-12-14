@@ -3,7 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>By Pitchoune Signature</title>
+<title>By Pitchoune Signature – Prothésiste ongulaire & nail art à Schweighouse-sur-Moder</title>
+<meta name="description" content="Pose américaine, semi-permanent et nail art sur rendez-vous à Schweighouse-sur-Moder, près de Haguenau. Hygiène stricte, instruments stérilisés, manucure dès 20 €.">
+<meta property="og:title" content="By Pitchoune Signature – L'art de créer votre signature">
+<meta property="og:description" content="Prothésiste ongulaire et nail art à domicile, Schweighouse-sur-Moder. Sur rendez-vous.">
+<meta property="og:image" content="https://bypitchounesignatureweb.netlify.app/logo.webp">
+<meta property="og:type" content="website"><meta property="og:locale" content="fr_FR">
+<link rel="icon" href="logo-s.webp">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NailSalon","name":"By Pitchoune Signature","url":"https://bypitchounesignatureweb.netlify.app","image":"https://bypitchounesignatureweb.netlify.app/logo.webp","email":"bypitchounesignature@gmail.com","priceRange":"15 € – 50 €","address":{"@type":"PostalAddress","addressLocality":"Schweighouse-sur-Moder","postalCode":"67590","addressCountry":"FR"},"sameAs":["https://www.instagram.com/bypitchounesignature/","https://www.tiktok.com/@bypitchounesignature"]}</script>
 <meta name="claude:search" content="Site vitrine immersif d'une prothésiste ongulaire à domicile spécialisée en nail art : logo doré entouré de flacons de vernis en 3D, rituel d'accueil, protocole d'hygiène et de stérilisation, carte des tarifs en cartes 3D, galerie de créations en mosaïque, visite du local modélisé en 3D, choix de boisson et de douceur, réservation. Style luxe noir, or et bordeaux. Ressemble au site d'une onglerie ou d'un institut de beauté haut de gamme.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -62,6 +69,8 @@ nav .links a:hover{color:var(--gold2)}
 @media(max-width:980px){#menu{display:grid;place-items:center}nav .links{position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:rgba(13,10,8,.97);border-bottom:1px solid var(--line);padding:8px max(5vw,16px) 18px;display:none}nav .links a{padding:12px 0;font-size:17px}nav.open .links{display:flex}}
 #fab{position:fixed;right:clamp(16px,2.5vw,32px);bottom:clamp(16px,2.5vw,32px);z-index:30;min-height:56px;padding:0 30px;font-size:17px;box-shadow:0 12px 34px rgba(0,0,0,.55),0 0 28px rgba(201,154,91,.4)}
 #fab svg{width:20px;height:20px}
+#fab{transition:opacity .35s,transform .35s}#fab.hide{opacity:0;transform:translateY(20px);pointer-events:none}
+footer details.legal{max-width:640px;margin:14px auto 0;font-size:13px;opacity:.8}footer details.legal summary{cursor:pointer}footer details.legal p{margin-top:8px}
 /* hero */
 #hero{position:relative;min-height:min(100svh,960px);display:grid;place-items:center;text-align:center;overflow:hidden;padding:110px max(5vw,16px) 80px;background:radial-gradient(ellipse at 50% 40%,#2e1f13 0%,#150f0b 46%,var(--bg) 74%)}
 #hero::after{content:"";position:absolute;inset:auto 0 0;height:140px;background:linear-gradient(transparent,var(--bg));pointer-events:none}
@@ -184,6 +193,7 @@ nav .links a:hover{color:var(--gold2)}
 .pc h3{font-size:25px;transform:translateZ(30px);padding-right:10px}
 .pc .price{position:absolute;top:16px;right:16px;transform:translateZ(70px);background:var(--foil);color:#1a110a;font:700 20px "Cormorant Garamond",serif;padding:6px 14px;border-radius:999px;white-space:nowrap;box-shadow:0 10px 20px rgba(0,0,0,.5)}
 .pc p{margin:0;color:var(--mut);font-size:15px;transform:translateZ(16px)}
+.pc .price.long{font-size:15px;padding:7px 12px;top:14px;right:14px}.pc:has(.price.long) .art{margin-top:22px}
 .sizes{display:flex;gap:6px;flex-wrap:wrap;transform:translateZ(36px)}
 .sizes button{min-width:52px;min-height:44px;border-radius:12px;border:1px solid var(--line);background:rgba(13,10,8,.6);color:var(--ink);font:500 15px Jost,sans-serif;cursor:pointer}
 .sizes button[aria-pressed=true]{background:var(--wine);border-color:var(--gold2);color:var(--gold2)}
@@ -454,12 +464,12 @@ footer p{margin:4px 0}
         <h2>Réservez votre moment Signature</h2>
       </div>
       <ol class="how">
-        <li><span>Choisissez votre prestation et votre créneau en ligne.</span></li>
-        <li><span>Indiquez votre boisson, votre douceur et vos idées de nail art dans la note.</span></li>
+        <li><span>Envoyez-moi un message avec la prestation souhaitée et vos disponibilités.</span></li>
+        <li><span>Ajoutez votre boisson, votre douceur et vos idées de nail art.</span></li>
         <li><span>Vous recevez la confirmation avec l'adresse exacte du rendez-vous.</span></li>
       </ol>
-      <a class="btn gold" href="https://calendly.com/" target="_blank" rel="noopener">Voir les disponibilités</a>
-      <p class="small" style="margin-top:14px">Lien de réservation provisoire, remplacé par la page Calendly de By Pitchoune Signature.</p>
+      <a class="btn gold" href="https://ig.me/m/bypitchounesignature" target="_blank" rel="noopener">Réserver par message Instagram</a>
+      <p class="small" style="margin-top:14px">Pas d'Instagram ? Écrivez à <a href="mailto:bypitchounesignature@gmail.com?subject=Demande%20de%20rendez-vous">bypitchounesignature@gmail.com</a>.</p>
     </div>
     <div class="treat rv">
       <span class="script" style="font-size:32px">Tout est prêt pour vous</span>
@@ -494,6 +504,7 @@ footer p{margin:4px 0}
   <p>L'art de créer votre signature</p>
   <p>Prothésiste ongulaire à domicile · Schweighouse-sur-Moder · Sur rendez-vous</p>
   <p>© <span id="yr"></span> By Pitchoune Signature</p>
+  <details class="legal"><summary>Mentions légales</summary><p>Éditrice : By Pitchoune Signature, prothésiste ongulaire, Schweighouse-sur-Moder (67). Contact : bypitchounesignature@gmail.com. Hébergeur : Netlify, Inc., 512 2nd Street, San Francisco, CA 94107, États-Unis. Ce site ne dépose aucun cookie publicitaire ; vos choix de boisson et de douceur restent uniquement dans votre navigateur.</p></details>
 </footer>
 
 <a id="fab" class="btn gold" href="#reserver"><svg viewBox="0 0 24 24" class="li"><path d="M4 7h16v13H4zM4 11h16M8 3v6M16 3v6"/></svg>Réserver</a>
@@ -584,7 +595,7 @@ $('#proto').innerHTML=proto.map(p=>`<div class="rv"><svg viewBox="0 0 24 24" cla
 /* carte */
 const tb=$('#tabs'),pn=$('#panels');
 tb.innerHTML=Object.entries(tabs).map(([k,v],i)=>`<button role="tab" id="t-${k}" aria-controls="p-${k}" aria-selected="${i==0}">${v.t}</button>`).join('');
-pn.innerHTML=Object.entries(tabs).map(([k,v],i)=>`<div class="cards" role="tabpanel" id="p-${k}" aria-labelledby="t-${k}" ${i?'hidden':''}>${v.items.map((it,j)=>`<article class="pc tilt" style="animation-delay:${j*.08}s"><div class="in"><span class="price">${it.sizes?it.sizes[0][1]+' €':it.p}</span><div class="art">${it.a()}</div><h3>${it.n}</h3>${it.sizes?`<div class="sizes" role="group" aria-label="Longueur">${it.sizes.map((s,j)=>`<button aria-pressed="${j==0}" data-p="${s[1]}" data-l="${j}">${s[0]}</button>`).join('')}</div>`:''}<p>${it.d}</p></div></article>`).join('')}</div>`).join('');
+pn.innerHTML=Object.entries(tabs).map(([k,v],i)=>`<div class="cards" role="tabpanel" id="p-${k}" aria-labelledby="t-${k}" ${i?'hidden':''}>${v.items.map((it,j)=>`<article class="pc tilt" style="animation-delay:${j*.08}s"><div class="in"><span class="price${!it.sizes&&it.p.length>6?' long':''}">${it.sizes?it.sizes[0][1]+' €':it.p}</span><div class="art">${it.a()}</div><h3>${it.n}</h3>${it.sizes?`<div class="sizes" role="group" aria-label="Longueur">${it.sizes.map((s,j)=>`<button aria-pressed="${j==0}" data-p="${s[1]}" data-l="${j}">${s[0]}</button>`).join('')}</div>`:''}<p>${it.d}</p></div></article>`).join('')}</div>`).join('');
 const poseArt=l=>{const el=$('#poseArt');if(el)el.innerHTML=nail3d('#f3d0c2','#c99a86',.4+l*.4,'<path d="M20 44 C40 30 80 30 100 44 L100 0 L20 0Z" fill="#fffaf3"/>')};
 poseArt(0);
 tb.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tb.querySelectorAll('button').forEach(x=>{const on=x==b;x.setAttribute('aria-selected',on);const p=$('#'+x.getAttribute('aria-controls'));p.hidden=!on;if(on)p.querySelectorAll('.pc').forEach(c=>{c.style.animation='none';c.offsetWidth;c.style.animation=''})})});
@@ -624,7 +635,7 @@ $('#shots').innerHTML=SHOTS.map(x=>`<figure class="rv"><img src="${x[0]}" alt=""
 let pick={d:'',s:''};try{pick=Object.assign(pick,JSON.parse(localStorage.getItem('bps-treat'))||{})}catch(_){}
 const opt=(arr,k)=>arr.map(o=>`<button aria-pressed="${o[0]==pick[k]}" data-k="${k}" data-v="${o[0]}"><svg viewBox="0 0 24 24" class="li"><path d="${o[1]}"/></svg>${o[0]}</button>`).join('');
 $('#drinks').innerHTML=opt(drinks,'d');$('#snacks').innerHTML=opt(snacks,'s');
-const say=()=>{const a=[pick.d,pick.s].filter(Boolean).map(x=>x.toLowerCase());$('#tmsg').textContent=a.length?`Noté : ${a.join(' et ')} ♡ Pensez à l’écrire dans la note de votre réservation.`:''};say();
+const say=()=>{const a=[pick.d,pick.s].filter(Boolean).map(x=>x.toLowerCase());$('#tmsg').textContent=a.length?`Noté : ${a.join(' et ')} ♡ Pensez à l’indiquer dans votre message de réservation.`:''};say();
 document.querySelectorAll('.opts').forEach(g=>g.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x==b));pick[b.dataset.k]=b.dataset.v;say();try{localStorage.setItem('bps-treat',JSON.stringify(pick))}catch(_){}}));
 
 /* copie e-mail */
@@ -634,6 +645,7 @@ $('#copy').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboa
 const nav=$('#nav'),mb=$('#menu');
 mb.onclick=()=>{const o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
 nav.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');mb.setAttribute('aria-expanded',false)}));
+const fab=$('#fab');const small=matchMedia('(max-width:700px)');new IntersectionObserver(es=>fab.classList.toggle('hide',small.matches&&es[0].isIntersecting),{threshold:.35}).observe($('#hero'));
 const onScroll=()=>nav.classList.toggle('solid',scrollY>40);addEventListener('scroll',onScroll,{passive:true});onScroll();
 
 /* apparition */
@@ -671,8 +683,8 @@ const hero3D=T=>{
   let mx=0,my=0,tx=0,ty=0,vis=true,spots=[];
   const size=()=>{const W=cv.clientWidth,H=cv.clientHeight;r.setSize(W,H,false);cam.aspect=W/H;cam.updateProjectionMatrix();
     const hw=Math.tan(15*Math.PI/180)*12*cam.aspect,n=W<700;
-    spots=n?[[-hw*.86,1.7,.21],[hw*.86,-.9,.2],[-hw*.84,-2.6,.18]]:[[-hw*.66,.5,.5],[hw*.64,1.1,.46],[hw*.82,-2.3,.34]];
-    const fp=n?[[-hw*.78,-1.6],[hw*.8,.1],[-hw*.7,1.2],[hw*.45,3.7],[-hw*.85,-3.4],[hw*.62,-1.9]]:[[-hw*.46,2.6],[hw*.46,2.9],[-hw*.44,-2.4],[hw*.5,-1.1],[-hw*.86,-1.7],[hw*.9,.3]];
+    spots=n?[[-hw*.97,2.3,.19],[hw*.97,-1.5,.18],[-hw*.97,-3.1,.16]]:[[-hw*.66,.5,.5],[hw*.64,1.1,.46],[hw*.82,-2.3,.34]];
+    const fp=n?[[-hw*.92,-1.2],[hw*.93,.6],[-hw*.9,1.0],[hw*.5,3.9],[-hw*.6,-3.9],[hw*.9,-3.2]]:[[-hw*.46,2.6],[hw*.46,2.9],[-hw*.44,-2.4],[hw*.5,-1.1],[-hw*.86,-1.7],[hw*.9,.3]];
     floats.forEach((f,i)=>{f.userData.x=fp[i][0];f.userData.y=fp[i][1]})};
   new ResizeObserver(size).observe(cv);size();
   addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5},{passive:true});
